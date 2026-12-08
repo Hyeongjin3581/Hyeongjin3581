@@ -105,15 +105,18 @@
       <a href="https://github.com/Hyeongjin3581/kdt2026-project1-teamproject">Repo 바로가기 →</a>
     </td>
     <td width="480" valign="top">
-      <h3>📅 Visit Reservation API</h3>
-      <p><b>개인 프로젝트</b><br/>
-      <code>Java 21</code> <code>Spring Boot 4.1</code> <code>JPA</code> <code>MySQL</code></p>
-      <p>동시 요청에도 중복 배정 없이 예약을 확정하는 API</p>
+      <h3>📚 KDT 2026 학습 기록</h3>
+      <p><b>성결대학교 산학협력단 풀스택 과정</b> · 2026.07 ~ 2026.12<br/>
+      <code>Java</code> <code>Spring Boot</code> <code>React</code> <code>Python</code></p>
+      <p>AI 딥러닝 중심의 자바 프론트엔드·백엔드 풀스택 과정 수업 실습</p>
       <ul>
-        <li>온케어의 추천·배정 로직을 개인 프로젝트로 다시 설계</li>
-        <li>유니크 제약과 낙관적 락으로 중복 배정 방지 설계</li>
+        <li><a href="https://github.com/Hyeongjin3581/kdt2026-springweb">springweb</a> · Spring Boot · JPA · JWT · Redis · WebSocket</li>
+        <li><a href="https://github.com/Hyeongjin3581/kdt2026-react">react</a> · React · Router · axios · STOMP · SSE</li>
+        <li><a href="https://github.com/Hyeongjin3581/kdt2026-backend">backend</a> · Java · MySQL · JDBC</li>
+        <li><a href="https://github.com/Hyeongjin3581/kdt2026-frontend">frontend</a> · HTML · CSS · JavaScript</li>
+        <li><a href="https://github.com/Hyeongjin3581/kdt2026-python">python</a> · Python · NumPy · pandas · Matplotlib</li>
       </ul>
-      <a href="https://github.com/Hyeongjin3581/visit-reservation-api">Repo 바로가기 →</a>
+      <a href="https://app.notion.com/p/KDT-7-6-12-28-39624243c2ee807593fce533ed30c01f">Notion 수업 정리 바로가기 →</a>
     </td>
   </tr>
 </table>
@@ -124,6 +127,7 @@
 
 | 프로젝트 | 내용 | 역할 |
 | --- | --- | --- |
+| [Visit Reservation API](https://github.com/Hyeongjin3581/visit-reservation-api) | 동시 요청에도 중복 배정 없이 예약을 확정하는 API · Java 21 · Spring Boot 4.1 · JPA · MySQL | 개인 프로젝트 (설계·구현) |
 | 말끔이 (졸업작품, 팀 센서스쿼드 4인) | 카메라로 쓰레기통 적재량을 판별해 앱으로 알려 주는 IoT 청소 보조 서비스 · Raspberry Pi 4B · TFLite | 하드웨어 구성 · 적재량 분류 모델 |
 | [미니 프로젝트 3](https://github.com/Hyeongjin3581/kdt2026-mini3-teamproject) | 고령 운전자 사고와 대중교통 접근성 데이터 분석 · pandas · Matplotlib | 팀장 |
 | [미니 프로젝트 2](https://github.com/Hyeongjin3581/kdt2026-mini2-teamproject) | 무인 장비 대여 플랫폼 · Java · JDBC · MySQL | 대여 · 반납 |
@@ -131,16 +135,10 @@
 
 <br/>
 
-### 📚 KDT 2026 학습 저장소
+### 📊 Languages
 
-> AI 딥러닝 중심의 자바 프론트엔드·백엔드 풀스택 과정 (성결대학교 산학협력단, 2026.07 ~ 2026.12)
-
-| 저장소 | 내용 |
-| --- | --- |
-| [kdt2026-springweb](https://github.com/Hyeongjin3581/kdt2026-springweb) | Spring Boot · JPA · JWT · Redis · WebSocket |
-| [kdt2026-react](https://github.com/Hyeongjin3581/kdt2026-react) | React · Router · axios · STOMP · SSE |
-| [kdt2026-backend](https://github.com/Hyeongjin3581/kdt2026-backend) | Java · MySQL · JDBC |
-| [kdt2026-frontend](https://github.com/Hyeongjin3581/kdt2026-frontend) | HTML · CSS · JavaScript |
-| [kdt2026-python](https://github.com/Hyeongjin3581/kdt2026-python) | Python · NumPy · pandas · Matplotlib |
+<p align="center">
+  <img src="./assets/languages.svg" width="100%" alt="저장소 언어 비율: Java 45.0%, JavaScript 18.4%, TypeScript 9.8%, Python 8.8%" />
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A3b82f6%2C100%3A0f172a&height=110&section=footer" width="100%" alt="" />
