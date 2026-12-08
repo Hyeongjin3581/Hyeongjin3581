@@ -106,16 +106,15 @@
     </td>
     <td width="480" valign="top">
       <h3>📚 KDT 2026 학습 기록</h3>
-      <p><b>성결대학교 산학협력단 풀스택 과정</b> · 2026.07 ~ 2026.12<br/>
+      <p><b>수업 실습 저장소</b> · 2026.07 ~ 2026.12<br/>
       <code>Java</code> <code>Spring Boot</code> <code>React</code> <code>Python</code></p>
-      <p>AI 딥러닝 중심의 자바 프론트엔드·백엔드 풀스택 과정 수업 실습</p>
-      <ul>
-        <li><a href="https://github.com/Hyeongjin3581/kdt2026-springweb">springweb</a> · Spring Boot · JPA · JWT · Redis · WebSocket</li>
-        <li><a href="https://github.com/Hyeongjin3581/kdt2026-react">react</a> · React · Router · axios · STOMP · SSE</li>
-        <li><a href="https://github.com/Hyeongjin3581/kdt2026-backend">backend</a> · Java · MySQL · JDBC</li>
-        <li><a href="https://github.com/Hyeongjin3581/kdt2026-frontend">frontend</a> · HTML · CSS · JavaScript</li>
-        <li><a href="https://github.com/Hyeongjin3581/kdt2026-python">python</a> · Python · NumPy · pandas · Matplotlib</li>
-      </ul>
+      <p>
+      <b>springweb</b> <a href="https://github.com/Hyeongjin3581/kdt2026-springweb">Repo 바로가기 →</a><br/>
+      <b>react</b> <a href="https://github.com/Hyeongjin3581/kdt2026-react">Repo 바로가기 →</a><br/>
+      <b>backend</b> <a href="https://github.com/Hyeongjin3581/kdt2026-backend">Repo 바로가기 →</a><br/>
+      <b>frontend</b> <a href="https://github.com/Hyeongjin3581/kdt2026-frontend">Repo 바로가기 →</a><br/>
+      <b>python</b> <a href="https://github.com/Hyeongjin3581/kdt2026-python">Repo 바로가기 →</a>
+      </p>
       <a href="https://app.notion.com/p/KDT-7-6-12-28-39624243c2ee807593fce533ed30c01f">Notion 수업 정리 바로가기 →</a>
     </td>
   </tr>
