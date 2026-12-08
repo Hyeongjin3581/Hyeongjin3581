@@ -75,8 +75,8 @@
       <code>Spring Boot</code> <code>JPA</code> <code>Redis</code> <code>SSE</code> <code>React·TS</code></p>
       <p>위치 기반 배달 주문 플랫폼, 업주 서버·점주 웹 담당</p>
       <ul>
-        <li>고객 주문을 SSE로 업주 웹에 실시간 전달, 접수·거절·조리 완료</li>
-        <li>메뉴판 Redis 캐시로 p95 2.61s → 11.5ms (커밋 뒤에만 무효화)</li>
+        <li>고객 주문을 SSE로 업주 웹에 실시간 전달</li>
+        <li>Redis 캐시로 메뉴판 조회 p95 2.61s → 11.5ms</li>
       </ul>
       <a href="https://github.com/Hyeongjin3581/kdt2026-project2-teamproject">Repo 바로가기 →</a>
     </td>
@@ -86,8 +86,8 @@
       <code>Spring Boot 4</code> <code>WebSocket</code> <code>Docker</code> <code>AWS EC2</code></p>
       <p>서버가 판정하는 실시간 2D 협동 좀비 생존 웹게임</p>
       <ul>
-        <li>위치·충돌·감염·탈출을 서버가 판정하는 구조로 설계</li>
-        <li>서울 리전 이전 RTT 90~110ms → 13~24ms, Actions 자동 배포</li>
+        <li>위치·충돌·감염·탈출을 서버가 판정</li>
+        <li>서울 리전 이전으로 RTT 90~110ms → 13~24ms</li>
       </ul>
       <a href="https://github.com/Hyeongjin3581/shutter-run">Repo 바로가기 →</a> · <a href="https://shutter-run-kr.duckdns.org">플레이 →</a>
     </td>
@@ -97,10 +97,10 @@
       <h3>🏠 온케어 스케줄</h3>
       <p><b>정규 프로젝트 1</b> · 4인 팀<br/>
       <code>Spring Boot</code> <code>JPA</code> <code>MySQL</code> <code>React</code></p>
-      <p>방문요양 일정 관리 서비스, 추천·결원 대체 백엔드 담당</p>
+      <p>방문요양 일정 관리 서비스, 추천·결원 대체 담당</p>
       <ul>
-        <li>필수 조건 필터 후 점수로 요양보호사 상위 3명 추천</li>
-        <li>결원 대체도 같은 추천 로직을 재사용해 같은 기준 유지</li>
+        <li>필수 조건 필터 후 점수로 상위 3명 추천</li>
+        <li>결원 대체에도 같은 추천 로직 재사용</li>
       </ul>
       <a href="https://github.com/Hyeongjin3581/kdt2026-project1-teamproject">Repo 바로가기 →</a>
     </td>
@@ -109,11 +109,11 @@
       <p><b>수업 실습 저장소</b> · 2026.07 ~ 2026.12<br/>
       <code>Java</code> <code>Spring Boot</code> <code>React</code> <code>Python</code></p>
       <p>
-      <b>springweb</b> <a href="https://github.com/Hyeongjin3581/kdt2026-springweb">Repo 바로가기 →</a><br/>
-      <b>react</b> <a href="https://github.com/Hyeongjin3581/kdt2026-react">Repo 바로가기 →</a><br/>
-      <b>backend</b> <a href="https://github.com/Hyeongjin3581/kdt2026-backend">Repo 바로가기 →</a><br/>
-      <b>frontend</b> <a href="https://github.com/Hyeongjin3581/kdt2026-frontend">Repo 바로가기 →</a><br/>
-      <b>python</b> <a href="https://github.com/Hyeongjin3581/kdt2026-python">Repo 바로가기 →</a>
+      <code>springweb</code> <a href="https://github.com/Hyeongjin3581/kdt2026-springweb">Repo 바로가기 →</a><br/>
+      <code>react&nbsp;&nbsp;&nbsp;&nbsp;</code> <a href="https://github.com/Hyeongjin3581/kdt2026-react">Repo 바로가기 →</a><br/>
+      <code>backend&nbsp;&nbsp;</code> <a href="https://github.com/Hyeongjin3581/kdt2026-backend">Repo 바로가기 →</a><br/>
+      <code>frontend&nbsp;</code> <a href="https://github.com/Hyeongjin3581/kdt2026-frontend">Repo 바로가기 →</a><br/>
+      <code>python&nbsp;&nbsp;&nbsp;</code> <a href="https://github.com/Hyeongjin3581/kdt2026-python">Repo 바로가기 →</a>
       </p>
       <a href="https://app.notion.com/p/KDT-7-6-12-28-39624243c2ee807593fce533ed30c01f">Notion 수업 정리 바로가기 →</a>
     </td>
@@ -126,11 +126,9 @@
 
 | 프로젝트 | 내용 | 역할 |
 | --- | --- | --- |
-| [Visit Reservation API](https://github.com/Hyeongjin3581/visit-reservation-api) | 동시 요청에도 중복 배정 없이 예약을 확정하는 API · Java 21 · Spring Boot 4.1 · JPA · MySQL | 개인 프로젝트 (설계·구현) |
-| 말끔이 (졸업작품, 팀 센서스쿼드 4인) | 카메라로 쓰레기통 적재량을 판별해 앱으로 알려 주는 IoT 청소 보조 서비스 · Raspberry Pi 4B · TFLite | 하드웨어 구성 · 적재량 분류 모델 |
-| [미니 프로젝트 3](https://github.com/Hyeongjin3581/kdt2026-mini3-teamproject) | 고령 운전자 사고와 대중교통 접근성 데이터 분석 · pandas · Matplotlib | 팀장 |
-| [미니 프로젝트 2](https://github.com/Hyeongjin3581/kdt2026-mini2-teamproject) | 무인 장비 대여 플랫폼 · Java · JDBC · MySQL | 대여 · 반납 |
-| [미니 프로젝트 1](https://github.com/Hyeongjin3581/kdt2026-mini1-teamproject) | 리뷰 커뮤니티 웹사이트 · HTML · CSS · JS | 커뮤니티 · 상세 페이지 |
+| [미니 프로젝트 3](https://github.com/Hyeongjin3581/kdt2026-mini3-teamproject) | 고령 운전자 사고·교통 접근성 분석 · pandas | 팀장 |
+| [미니 프로젝트 2](https://github.com/Hyeongjin3581/kdt2026-mini2-teamproject) | 무인 장비 대여 플랫폼 · Java · JDBC · MySQL | 대여·반납 |
+| [미니 프로젝트 1](https://github.com/Hyeongjin3581/kdt2026-mini1-teamproject) | 리뷰 커뮤니티 웹사이트 · HTML · CSS · JS | 커뮤니티·상세 |
 
 <br/>
 
