@@ -8,6 +8,7 @@
 
 <a href="mailto:poll3581@naver.com"><img src="https://img.shields.io/badge/Email-poll3581@naver.com-3B82F6?style=flat-square" /></a>
 <a href="https://app.notion.com/p/KDT-7-6-12-28-39624243c2ee807593fce533ed30c01f"><img src="https://img.shields.io/badge/Notion-KDT_%EC%88%98%EC%97%85_%EC%A0%95%EB%A6%AC-000000?style=flat-square&logo=notion&logoColor=white" /></a>
+<a href="https://shutter-run-kr.duckdns.org"><img src="https://img.shields.io/badge/Play-Shutter_Run-22C55E?style=flat-square" /></a>
 
 </div>
 
@@ -15,34 +16,52 @@
 
 ### 👋 About
 
-- Java, Spring Boot, JPA, MySQL로 REST API를 만들어 온 신입 백엔드 개발자입니다.
-- 업무 규칙을 코드로 옮기는 설계와 데이터 정합성(소프트 삭제, 유니크 제약, 동시성 제어)에 관심이 있습니다.
-- 지금은 팀 프로젝트에서 맡았던 추천·배정 로직을 개인 프로젝트로 다시 설계하고 있습니다.
+- Java · Spring Boot · JPA · MySQL로 REST API를 만들어 온 **신입 백엔드 개발자**입니다.
+- 숫자로 확인하는 개발을 좋아합니다.
+  - 고객 메뉴판 조회를 Redis로 캐시해 **p95 2.61s → 11.5ms** (k6 600명, 로컬 측정) — 띱
+  - 실시간 게임 서버를 AWS 서울 리전으로 옮겨 **RTT 90\~110ms → 13\~24ms**, push 후 약 4분 안에 자동 배포 — 셔터런
+- 결과를 설명할 수 있는 로직(필수 조건은 필터, 선호는 점수)과 데이터 정합성에 관심이 많습니다.
 
 <br/>
 
-### 🛠 경험 기술
+### 🛠 Tech Stack
 
-![Java](https://img.shields.io/badge/Java-21-black?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-4.1-6DB33F?style=flat&logo=springboot&logoColor=white)
+**Backend**<br/>
+![Java](https://img.shields.io/badge/Java-17%20%7C%2021-black?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-4-6DB33F?style=flat&logo=springboot&logoColor=white)
+![JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat&logo=spring&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-FB015B?style=flat&logo=jsonwebtokens&logoColor=white)
 ![WebSocket SSE](https://img.shields.io/badge/WebSocket%C2%B7SSE-4A5568?style=flat)
 
+**DevOps · 측정**<br/>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat&logo=gradle&logoColor=white)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=flat&logo=k6&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+
+**Frontend**<br/>
+![React](https://img.shields.io/badge/React-19-61DAFB?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
-![React](https://img.shields.io/badge/React-19-61DAFB?style=flat&logo=react&logoColor=61DAFB)
 
+**Python · AI · IoT**<br/>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=flat&logo=tensorflow&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
 
+**Collaboration**<br/>
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 
 <br/>
 
@@ -51,53 +70,64 @@
 <table>
   <tr>
     <td width="480" valign="top">
-      <h3>🏠 온케어 스케줄</h3>
-      <p><b>정규 프로젝트 1</b> · 4인 팀<br/>
-      <code>Spring Boot</code> <code>JPA</code> <code>MySQL</code> <code>React</code></p>
-      <p>방문요양 일정 관리 서비스, 추천·결원 관리 백엔드 담당</p>
+      <h3>🛵 띱 (DDIP)</h3>
+      <p><b>정규 프로젝트 2</b> · 5인 팀 · 진행 중<br/>
+      <code>Spring Boot</code> <code>JPA</code> <code>Redis</code> <code>SSE</code> <code>React·TS</code></p>
+      <p>위치 기반 배달 주문 플랫폼, 업주 서버·점주 웹 담당</p>
       <ul>
-        <li>조건 필터와 100점 점수로 요양보호사 상위 3명 추천</li>
-        <li>외래키 삭제 오류를 소프트 삭제로 해결</li>
+        <li>고객 주문을 SSE로 업주 웹에 실시간 전달, 접수·거절·조리 완료</li>
+        <li>메뉴판 Redis 캐시로 p95 2.61s → 11.5ms (커밋 뒤에만 무효화)</li>
       </ul>
-      <a href="https://github.com/Hyeongjin3581/kdt2026-project1-teamproject">Repo 바로가기 →</a>
+      <a href="https://github.com/Hyeongjin3581/kdt2026-project2-teamproject">Repo 바로가기 →</a>
     </td>
     <td width="480" valign="top">
-      <h3>🔐 무인 장비 대여 플랫폼</h3>
-      <p><b>미니 프로젝트 2</b> · 4인 팀<br/>
-      <code>Java</code> <code>JDBC</code> <code>MySQL</code></p>
-      <p>JDBC 기반 MVC 대여 시스템, 대여·반납 담당</p>
+      <h3>🧟 셔터런 (Shutter Run)</h3>
+      <p><b>개인 프로젝트</b> · 진행 중<br/>
+      <code>Spring Boot 4</code> <code>WebSocket</code> <code>Docker</code> <code>AWS EC2</code></p>
+      <p>서버가 판정하는 실시간 2D 협동 좀비 생존 웹게임</p>
       <ul>
-        <li>장비 상태 검사부터 대여·반납까지 흐름 구현</li>
-        <li>반납 상태에 따라 대여가능·점검중 분기</li>
+        <li>위치·충돌·감염·탈출을 서버가 판정하는 구조로 설계</li>
+        <li>서울 리전 이전 RTT 90~110ms → 13~24ms, Actions 자동 배포</li>
       </ul>
-      <a href="https://github.com/Hyeongjin3581/kdt2026-mini2-teamproject">Repo 바로가기 →</a>
+      <a href="https://github.com/Hyeongjin3581/shutter-run">Repo 바로가기 →</a> · <a href="https://shutter-run-kr.duckdns.org">플레이 →</a>
     </td>
   </tr>
   <tr>
     <td width="480" valign="top">
+      <h3>🏠 온케어 스케줄</h3>
+      <p><b>정규 프로젝트 1</b> · 4인 팀<br/>
+      <code>Spring Boot</code> <code>JPA</code> <code>MySQL</code> <code>React</code></p>
+      <p>방문요양 일정 관리 서비스, 추천·결원 대체 백엔드 담당</p>
+      <ul>
+        <li>필수 조건 필터 후 점수로 요양보호사 상위 3명 추천</li>
+        <li>결원 대체도 같은 추천 로직을 재사용해 같은 기준 유지</li>
+      </ul>
+      <a href="https://github.com/Hyeongjin3581/kdt2026-project1-teamproject">Repo 바로가기 →</a>
+    </td>
+    <td width="480" valign="top">
       <h3>📅 Visit Reservation API</h3>
-      <p><b>개인 프로젝트</b> · 진행 중<br/>
+      <p><b>개인 프로젝트</b><br/>
       <code>Java 21</code> <code>Spring Boot 4.1</code> <code>JPA</code> <code>MySQL</code></p>
       <p>동시 요청에도 중복 배정 없이 예약을 확정하는 API</p>
       <ul>
-        <li>1주차: 엔티티 5개, API 7개, 테스트 11개</li>
+        <li>온케어의 추천·배정 로직을 개인 프로젝트로 다시 설계</li>
         <li>유니크 제약과 낙관적 락으로 중복 배정 방지 설계</li>
       </ul>
       <a href="https://github.com/Hyeongjin3581/visit-reservation-api">Repo 바로가기 →</a>
     </td>
-    <td width="480" valign="top">
-      <h3>📝 Notes</h3>
-      <p><b>정리 노트</b> · 개인<br/>
-      <code>Notion</code></p>
-      <p>국비 과정 수업과 프로젝트를 날짜별로 정리한 노트</p>
-      <ul>
-        <li>HTML부터 Spring·React까지 날짜별 수업 정리</li>
-        <li>프로젝트별 담당 역할과 포트폴리오 정리</li>
-      </ul>
-      <a href="https://app.notion.com/p/KDT-7-6-12-28-39624243c2ee807593fce533ed30c01f">Notion 바로가기 →</a>
-    </td>
   </tr>
 </table>
+
+<br/>
+
+### 📂 Other Projects
+
+| 프로젝트 | 내용 | 역할 |
+| --- | --- | --- |
+| 말끔이 (졸업작품, 팀 센서스쿼드 4인) | 카메라로 쓰레기통 적재량을 판별해 앱으로 알려 주는 IoT 청소 보조 서비스 · Raspberry Pi 4B · TFLite | 하드웨어 구성 · 적재량 분류 모델 |
+| [미니 프로젝트 3](https://github.com/Hyeongjin3581/kdt2026-mini3-teamproject) | 고령 운전자 사고와 대중교통 접근성 데이터 분석 · pandas · Matplotlib | 팀장 |
+| [미니 프로젝트 2](https://github.com/Hyeongjin3581/kdt2026-mini2-teamproject) | 무인 장비 대여 플랫폼 · Java · JDBC · MySQL | 대여 · 반납 |
+| [미니 프로젝트 1](https://github.com/Hyeongjin3581/kdt2026-mini1-teamproject) | 리뷰 커뮤니티 웹사이트 · HTML · CSS · JS | 커뮤니티 · 상세 페이지 |
 
 <br/>
 
@@ -111,6 +141,6 @@
 | [kdt2026-react](https://github.com/Hyeongjin3581/kdt2026-react) | React · Router · axios · STOMP · SSE |
 | [kdt2026-backend](https://github.com/Hyeongjin3581/kdt2026-backend) | Java · MySQL · JDBC |
 | [kdt2026-frontend](https://github.com/Hyeongjin3581/kdt2026-frontend) | HTML · CSS · JavaScript |
-| [kdt2026-python](https://github.com/Hyeongjin3581/kdt2026-python) | Python |
+| [kdt2026-python](https://github.com/Hyeongjin3581/kdt2026-python) | Python · NumPy · pandas · Matplotlib |
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A3b82f6%2C100%3A0f172a&height=110&section=footer" width="100%" alt="" />
